@@ -1,0 +1,309 @@
+Assocon Context File
+
+Purpose:
+A LinkedIn-like professional networking and association management platform where associations manage members, members share opportunities, attend events, build professional connections, and use a digital membership card as their professional identity.
+
+User/Roles:
+Platform Level
+│
+├── Super Admin
+├── Platform Admin
+└── Support Staff
+
+Association Level
+│
+├── Governing Body
+│   ├── President
+│   ├── Vice President
+│   ├── Secretary
+│   └── Treasurer
+│
+├── Association Admin
+├── Committee Member
+└── Member
+
+Public
+│
+└── Guest Visitor
+
+
+Main Modules:
+1. Onboarding & Membership
+2. Digital Identity Card
+3. Networking
+4. Opportunities
+5. Events
+6. Posts & Feed
+7. Notifications
+8. Association Management
+
+
+Tech Stack:
+Frontend
+│
+├── React Web
+└── React Native Mobile
+
+Backend
+│
+├── Node.js
+├── Express.js
+├── Socket.IO
+└── JWT Auth
+
+Database
+│
+└── MongoDB
+
+Storage
+│
+└── AWS S3
+
+Notifications
+│
+└── Firebase FCM
+
+Deployment
+│
+├── Frontend -> Vercel
+├── Backend -> AWS EC2 / ECS
+└── Database -> MongoDB Atlas
+
+Key Work Flows:
+1. Federation & Association Onboarding
+2. Member Onboarding & Digital Identity
+3. Networking & Professional Connections
+4. Opportunities Discovery & Collaboration
+5. Event Hosting, Participation & Community Engagement
+
+
+First Prompt to Antigravity:
+# ASSOCON - Project Context
+
+## Product Vision
+
+ASSOCON is a global professional networking and association management platform.
+
+The platform combines the networking capabilities of LinkedIn with association management, event management, member engagement, opportunity sharing, and digital identity management.
+
+The goal is to create a digital ecosystem where federations, associations, and their members can connect, collaborate, discover opportunities, participate in events, and build meaningful professional relationships.
+
+Every member should have a verified professional identity through a Digital Membership Card that can be shared similarly to a business visiting card.
+
+The platform must be designed as a scalable multi-tenant SaaS solution capable of supporting thousands of associations worldwide.
+
+---
+
+## Core Entities
+
+### Federation
+
+Represents a parent organization that may manage multiple associations.
+
+### Association
+
+Represents an organization that manages members and activities.
+
+### Member
+
+Represents an individual professional belonging to one or more associations.
+
+### Governing Body
+
+Represents leadership positions within an association.
+
+### Event
+
+Represents professional, networking, educational, or business events.
+
+### Opportunity
+
+Represents jobs, internships, partnerships, collaborations, investments, vendor requirements, mentorships, and other professional opportunities.
+
+### Post
+
+Represents content shared by members or associations.
+
+### Digital Membership Card
+
+Represents the verified professional identity of a member.
+
+---
+
+## User Roles
+
+### Platform Level
+
+* Super Admin
+* Platform Admin
+* Support Staff
+
+### Association Level
+
+* Governing Body
+
+  * President
+  * Vice President
+  * Secretary
+  * Treasurer
+* Association Admin
+* Committee Member
+* Member
+
+### Public
+
+* Guest Visitor
+
+Authorization must be implemented using a Role-Based Access Control (RBAC) system with permission-based access.
+
+---
+
+## Main Modules
+
+### 1. Onboarding & Membership
+
+Federation, Association, and Member onboarding and management.
+
+### 2. Digital Identity Card
+
+Professional digital identity and member verification.
+
+### 3. Networking
+
+Member directory, connections, messaging, and relationship building.
+
+### 4. Opportunities
+
+Jobs, internships, business opportunities, partnerships, investments, mentorships, and collaborations.
+
+### 5. Events
+
+Creation, registration, participation, attendance tracking, and engagement.
+
+### 6. Posts & Feed
+
+Professional content sharing and engagement.
+
+### 7. Notifications
+
+In-app, email, and push notifications.
+
+### 8. Association Management
+
+Member administration, committees, announcements, and governance.
+
+---
+
+## Key Workflows
+
+### Federation & Association Onboarding
+
+Registration → Verification → Approval → Management
+
+### Member Onboarding & Digital Identity
+
+Registration → Approval → Digital Card Generation
+
+### Networking & Professional Connections
+
+Discovery → Connection → Communication
+
+### Opportunities Discovery & Collaboration
+
+Publish → Discover → Connect → Collaborate
+
+### Event Hosting & Participation
+
+Create Event → Register → Attend → Engage
+
+---
+
+## Technical Stack
+
+### Frontend
+
+* React.js (Web)
+* React Native (Future Mobile Applications)
+* TypeScript
+* Tailwind CSS
+
+### Backend
+
+* Node.js
+* Express.js
+* Socket.IO
+* JWT Authentication
+
+### Database
+
+* MongoDB Atlas
+
+### Storage
+
+* AWS S3
+
+### Notifications
+
+* Firebase Cloud Messaging (FCM)
+
+### Deployment
+
+* Frontend: Vercel
+* Backend: AWS EC2/ECS
+* Database: MongoDB Atlas
+
+---
+
+## Architecture Principles
+
+1. Web application will be developed first.
+2. Mobile applications will be developed later using React Native.
+3. All business logic must reside in backend services.
+4. Frontend applications must consume APIs only.
+5. APIs should be reusable by both web and mobile applications.
+6. System should support future microservice migration if needed.
+7. Database design should support multi-tenancy.
+8. Design for scalability and maintainability from day one.
+
+---
+
+## Initial Scope (MVP)
+
+Focus only on:
+
+1. Association Onboarding
+2. Member Onboarding
+3. Digital Membership Card
+4. Member Directory
+5. Networking
+6. Opportunities
+7. Events
+8. Posts Feed
+9. Notifications
+
+Advanced modules can be added later.
+
+---
+
+## Instructions
+
+Do not generate code yet.
+
+First analyze the entire product and provide:
+
+1. Complete System Architecture
+2. Database Design
+3. Entity Relationship Design
+4. Multi-Tenant Strategy
+5. RBAC Design
+6. API Structure
+7. Folder Structure
+8. Recommended Development Roadmap
+9. Risks and Improvements
+10. Suggested Features Missing From The Current Design
+
+Act as a Senior Product Architect and Technical Architect before acting as a developer.
+
+
+
+
